@@ -1,0 +1,6 @@
+{
+  "name": "ChronoX",
+  "description": "Smart alarm clock with live digital clock, customizable alarms, gradual volume, timer, stopwatch, world clock, and sleep schedule.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

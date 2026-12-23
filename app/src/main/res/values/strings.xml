@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">ChronoX</string>
+
+    <!-- Navigation -->
+    <string name="nav_clock">Clock</string>
+    <string name="nav_alarms">Alarms</string>
+    <string name="nav_timer">Timer</string>
+    <string name="nav_stopwatch">Stopwatch</string>
+    <string name="nav_sleep">Sleep</string>
+
+    <!-- Clock / Home -->
+    <string name="next_alarm_prefix">Next alarm</string>
+    <string name="no_upcoming_alarms">No upcoming alarms</string>
+    <string name="world_clock_title">World Clock</string>
+    <string name="add_city">Add city</string>
+    <string name="empty_world_clock">Add cities to track global time zones at a glance.</string>
+
+    <!-- Alarms -->
+    <string name="alarms_title">Alarms</string>
+    <string name="create_alarm">New Alarm</string>
+    <string name="edit_alarm">Edit Alarm</string>
+    <string name="alarm_label_hint">Alarm label (e.g. Morning Run)</string>
+    <string name="alarm_sound">Alarm Sound</string>
+    <string name="gradual_volume">Gradual Volume</string>
+    <string name="vibration">Vibration</string>
+    <string name="snooze_duration">Snooze Duration</string>
+    <string name="delete_alarm">Delete Alarm</string>
+    <string name="save_alarm">Save Alarm</string>
+    <string name="empty_alarms_title">No Alarms Set</string>
+    <string name="empty_alarms_desc">Tap + to schedule a smart alarm with custom sound and gradual fade-in.</string>
+
+    <!-- Ringing Screen -->
+    <string name="snooze">Snooze</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="slide_to_dismiss">Slide to Dismiss</string>
+    <string name="timer_complete">Timer Finished</string>
+
+    <!-- Timer & Stopwatch -->
+    <string name="timer_title">Timer</string>
+    <string name="stopwatch_title">Stopwatch</string>
+    <string name="start">Start</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="reset">Reset</string>
+    <string name="lap">Lap</string>
+
+    <!-- Sleep -->
+    <string name="sleep_title">Sleep Schedule</string>
+    <string name="bedtime">Bedtime</string>
+    <string name="wake_up">Wake Up</string>
+    <string name="bedtime_reminder">Bedtime Reminder</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="appearance">Appearance</string>
+    <string name="sound_and_vibration">Sound &amp; Vibration</string>
+    <string name="time_and_notifications">Time &amp; Notifications</string>
+</resources>
